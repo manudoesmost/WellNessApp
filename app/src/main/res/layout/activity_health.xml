@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121516"
+    tools:context=".HealthActivity">
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#F8F9FA">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to Healthy Recipes"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:textColor="#0345D9"
+            android:background="@drawable/shape"
+            android:padding="16dp"
+            android:elevation="4dp" />
+
+        <!-- Hero Image -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            android:src="@drawable/image2"
+            android:scaleType="centerCrop"
+            android:contentDescription="Healthy food dishes" />
+
+        <!-- Recipes Content -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="8dp">
+
+            <TextView
+                android:id="@+id/recipesText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:lineSpacingExtra="8sp"
+                android:textColor="#212121"
+                android:padding="12dp"
+                android:text="Healthy Recipes\n\n1. Fruit Salad\nA refreshing mix of fresh fruits like bananas, apples, oranges, and berries.\n\n2. Grilled Chicken\nJuicy low-fat grilled chicken served with a side of roasted vegetables.\n\n3. Vegetable Stir Fry\nColorful mix of carrots, broccoli, bell peppers, and snap peas lightly stir-fried.\n\n4. Oatmeal Breakfast\nCreamy oats cooked with milk and topped with fresh fruits and nuts.\n\n5. Avocado Toast\nWhole grain bread topped with mashed avocado, cherry tomatoes, and a sprinkle of seeds.\n\n6. Boiled Eggs\nProtein-packed soft or hard-boiled eggs – simple and nutritious.\n\n7. Smoothie Bowl\nThick blended fruits topped with yogurt, granola, and nuts.\n\n8. Brown Rice and Beans\nFiber-rich brown rice paired with seasoned beans.\n\n9. Baked Fish\nDelicate white fish baked with lemon, garlic, and herbs.\n\n10. Greek Yogurt with Honey\nCreamy Greek yogurt drizzled with natural honey and topped with berries." />
+        </ScrollView>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F9FAFB"
+    tools:context=".WeeklyGoalsActivity">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#F3E5F5">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Title -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Weekly Goals"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:textColor="#6A1B9A"
+                    android:gravity="center"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Weekly Progress Card -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#FFFFFF"
+                    android:padding="20dp"
+                    android:elevation="6dp"
+                    android:layout_marginBottom="20dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Overall Weekly Progress"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="#333"/>
+
+                    <ProgressBar
+                        android:layout_width="match_parent"
+                        android:layout_height="14dp"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:max="100"
+                        android:progress="55"
+                        android:progressTint="#8E24AA"
+                        android:progressBackgroundTint="#E0E0E0"
+                        android:layout_marginTop="12dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="55% completed"
+                        android:textColor="#8E24AA"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:layout_marginTop="8dp"/>
+                </LinearLayout>
+
+                <!-- Goal Cards -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginBottom="20dp">
+
+                    <!-- Meditation Goal -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:background="#FFFFFF"
+                        android:padding="16dp"
+                        android:elevation="4dp"
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Meditation: 5 sessions"
+                            android:textSize="16sp"
+                            android:textColor="#6A1B9A"/>
+
+                        <ProgressBar
+                            android:layout_width="100dp"
+                            android:layout_height="12dp"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:max="5"
+                            android:progress="3"
+                            android:progressTint="#6A1B9A"
+                            android:progressBackgroundTint="#E0E0E0"/>
+                    </LinearLayout>
+
+                    <!-- Hydration Goal -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:background="#FFFFFF"
+                        android:padding="16dp"
+                        android:elevation="4dp"
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Hydration: 14 liters"
+                            android:textSize="16sp"
+                            android:textColor="#0288D1"/>
+
+                        <ProgressBar
+                            android:layout_width="100dp"
+                            android:layout_height="12dp"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:max="14"
+                            android:progress="9"
+                            android:progressTint="#0288D1"
+                            android:progressBackgroundTint="#E0E0E0"/>
+                    </LinearLayout>
+
+                    <!-- Exercise Goal -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:background="#FFFFFF"
+                        android:padding="16dp"
+                        android:elevation="4dp"
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Exercise: 150 min"
+                            android:textSize="16sp"
+                            android:textColor="#43A047"/>
+
+                        <ProgressBar
+                            android:layout_width="100dp"
+                            android:layout_height="12dp"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:max="150"
+                            android:progress="90"
+                            android:progressTint="#43A047"
+                            android:progressBackgroundTint="#E0E0E0"/>
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- Add Goal Button -->
+                <Button
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Add New Goal"
+                    android:textSize="16sp"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#8E24AA"/>
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </RelativeLayout>
+</ScrollView>
